@@ -1,0 +1,324 @@
+{
+ "n": 87,
+ "features": [
+  "savings",
+  "pc1",
+  "pc2",
+  "ua_safety",
+  "ua_healthcare",
+  "ua_tolerance",
+  "ua_environment",
+  "social_support"
+ ],
+ "cv": {
+  "mean": {
+   "R2": -0.025,
+   "R2_ci": [
+    -0.098,
+    -0.002
+   ],
+   "R2_split_range": [
+    -0.055,
+    -0.005
+   ],
+   "MAE": 0.689
+  },
+  "savings": {
+   "R2": 0.377,
+   "R2_ci": [
+    0.188,
+    0.492
+   ],
+   "R2_split_range": [
+    0.317,
+    0.406
+   ],
+   "MAE": 0.548
+  },
+  "ridge": {
+   "R2": 0.716,
+   "R2_ci": [
+    0.598,
+    0.806
+   ],
+   "R2_split_range": [
+    0.691,
+    0.747
+   ],
+   "MAE": 0.363
+  },
+  "boosting": {
+   "R2": 0.678,
+   "R2_ci": [
+    0.535,
+    0.788
+   ],
+   "R2_split_range": [
+    0.646,
+    0.717
+   ],
+   "MAE": 0.385
+  },
+  "raw_prices": {
+   "R2": 0.685,
+   "R2_ci": [
+    0.555,
+    0.789
+   ],
+   "R2_split_range": [
+    0.646,
+    0.733
+   ],
+   "MAE": 0.366
+  },
+  "no_prices": {
+   "R2": 0.734,
+   "R2_ci": [
+    0.617,
+    0.81
+   ],
+   "R2_split_range": [
+    0.707,
+    0.761
+   ],
+   "MAE": 0.362
+  },
+  "log_salary": {
+   "R2": 0.494,
+   "R2_ci": [
+    0.338,
+    0.615
+   ],
+   "R2_split_range": [
+    0.465,
+    0.512
+   ],
+   "MAE": 0.485
+  },
+  "no_social": {
+   "R2": 0.588,
+   "R2_ci": [
+    0.428,
+    0.723
+   ],
+   "R2_split_range": [
+    0.556,
+    0.613
+   ],
+   "MAE": 0.438
+  },
+  "social_only": {
+   "R2": 0.644,
+   "R2_ci": [
+    0.442,
+    0.767
+   ],
+   "R2_split_range": [
+    0.607,
+    0.663
+   ],
+   "MAE": 0.429
+  },
+  "salary_plus_social": {
+   "R2": 0.751,
+   "R2_ci": [
+    0.616,
+    0.833
+   ],
+   "R2_split_range": [
+    0.728,
+    0.767
+   ],
+   "MAE": 0.337
+  }
+ },
+ "gains": {
+  "ridge - savings": {
+   "gain": 0.339,
+   "ci": [
+    0.186,
+    0.534
+   ]
+  },
+  "ridge - log_salary": {
+   "gain": 0.222,
+   "ci": [
+    0.093,
+    0.36
+   ]
+  },
+  "ridge - boosting": {
+   "gain": 0.038,
+   "ci": [
+    -0.061,
+    0.133
+   ]
+  },
+  "ridge - raw_prices": {
+   "gain": 0.031,
+   "ci": [
+    -0.065,
+    0.121
+   ]
+  },
+  "ridge - no_prices": {
+   "gain": -0.018,
+   "ci": [
+    -0.069,
+    0.029
+   ]
+  },
+  "ridge - no_social": {
+   "gain": 0.128,
+   "ci": [
+    -0.011,
+    0.24
+   ]
+  },
+  "no_social - savings": {
+   "gain": 0.211,
+   "ci": [
+    0.03,
+    0.43
+   ]
+  },
+  "no_social - log_salary": {
+   "gain": 0.094,
+   "ci": [
+    -0.014,
+    0.243
+   ]
+  },
+  "salary_plus_social - log_salary": {
+   "gain": 0.256,
+   "ci": [
+    0.113,
+    0.384
+   ]
+  }
+ },
+ "shap": {
+  "base": 6.046,
+  "ridge_alpha": 12.69,
+  "per_feature": {
+   "savings": 0.127,
+   "pc1": 0.098,
+   "pc2": 0.056,
+   "ua_safety": 0.026,
+   "ua_healthcare": 0.107,
+   "ua_tolerance": 0.101,
+   "ua_environment": 0.079,
+   "social_support": 0.294
+  },
+  "all": {
+   "social support": {
+    "share": 0.398,
+    "ci": [
+     0.243,
+     0.558
+    ]
+   },
+   "quality of life": {
+    "share": 0.319,
+    "ci": [
+     0.124,
+     0.463
+    ]
+   },
+   "money": {
+    "share": 0.172,
+    "ci": [
+     0.052,
+     0.282
+    ]
+   },
+   "prices": {
+    "share": 0.11,
+    "ci": [
+     0.049,
+     0.306
+    ]
+   }
+  },
+  "high": {
+   "social support": {
+    "share": 0.315,
+    "ci": [
+     0.182,
+     0.475
+    ]
+   },
+   "quality of life": {
+    "share": 0.306,
+    "ci": [
+     0.074,
+     0.462
+    ]
+   },
+   "money": {
+    "share": 0.265,
+    "ci": [
+     0.079,
+     0.437
+    ]
+   },
+   "prices": {
+    "share": 0.114,
+    "ci": [
+     0.036,
+     0.362
+    ]
+   }
+  },
+  "all_social_first": 0.7,
+  "high_social_first": 0.394
+ },
+ "robustness": {
+  "savings, 80 countries": {
+   "R2": 0.447,
+   "R2_ci": [
+    0.261,
+    0.571
+   ],
+   "R2_split_range": [
+    0.397,
+    0.471
+   ],
+   "MAE": 0.397
+  },
+  "ridge, 80 countries": {
+   "R2": 0.697,
+   "R2_ci": [
+    0.578,
+    0.777
+   ],
+   "R2_split_range": [
+    0.675,
+    0.716
+   ],
+   "MAE": 0.306
+  },
+  "savings, 242 cities": {
+   "R2": 0.417,
+   "R2_ci": [
+    0.255,
+    0.543
+   ],
+   "R2_split_range": [
+    0.397,
+    0.43
+   ]
+  },
+  "ridge, 242 cities": {
+   "R2": 0.748,
+   "R2_ci": [
+    0.561,
+    0.849
+   ],
+   "R2_split_range": [
+    0.719,
+    0.764
+   ]
+  }
+ }
+}

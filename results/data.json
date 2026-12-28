@@ -1,0 +1,185 @@
+{
+ "numbeo_cities": 4874,
+ "teleport_raw": 266,
+ "whr_countries": 143,
+ "us_rows_fixed": 65,
+ "us_states_fixed": 39,
+ "teleport_used": 265,
+ "matched_with_prices": 248,
+ "not_in_prices": [
+  [
+   "Andorra",
+   "Andorra"
+  ],
+  [
+   "Brno",
+   "Czech Republic"
+  ],
+  [
+   "Cardiff",
+   "United Kingdom"
+  ],
+  [
+   "Chiang Mai",
+   "Thailand"
+  ],
+  [
+   "Krakow",
+   "Poland"
+  ],
+  [
+   "Las Palmas de Gran Canaria",
+   "Spain"
+  ],
+  [
+   "Palo Alto",
+   "United States"
+  ],
+  [
+   "Porto Alegre",
+   "Brazil"
+  ],
+  [
+   "Prague",
+   "Czech Republic"
+  ],
+  [
+   "Saint Petersburg",
+   "Russia"
+  ],
+  [
+   "San Antonio",
+   "United States"
+  ],
+  [
+   "San Jose",
+   "Costa Rica"
+  ],
+  [
+   "San Juan",
+   "Puerto Rico"
+  ],
+  [
+   "San Salvador",
+   "El Salvador"
+  ],
+  [
+   "Skopje",
+   "North Macedonia"
+  ],
+  [
+   "St. Louis",
+   "United States"
+  ],
+  [
+   "The Hague",
+   "Netherlands"
+  ]
+ ],
+ "with_happiness": 243,
+ "no_happiness": [
+  "Belize City",
+  "Doha",
+  "Gibraltar",
+  "Havana",
+  "Minsk"
+ ],
+ "final_cities": 242,
+ "missing_prices": [
+  "Kansas City"
+ ],
+ "filled_cells": 3,
+ "price_cells": 7260,
+ "filled": [
+  [
+   "Louisville",
+   "mobile_1min"
+  ],
+  [
+   "Boulder",
+   "mobile_1min"
+  ],
+  [
+   "Buffalo",
+   "buy_m2_center"
+  ]
+ ],
+ "countries": 87,
+ "single_city_countries": 54,
+ "us_cities": 60,
+ "cities_by_continent": {
+  "Europe": 100,
+  "North America": 77,
+  "Asia": 35,
+  "South America": 14,
+  "Oceania": 8,
+  "Africa": 8
+ },
+ "low_quality_cities": 6,
+ "country_summary": {
+  "net_salary": {
+   "mean": 1467.7870114942532,
+   "sd": 1318.8318196034409,
+   "min": 196.11,
+   "median": 941.34,
+   "max": 5968.01
+  },
+  "total_cost": {
+   "mean": 1258.3758045977013,
+   "sd": 650.3847536552005,
+   "min": 355.78999999999996,
+   "median": 1131.46,
+   "max": 3393.275
+  },
+  "savings": {
+   "mean": 197.84428160919535,
+   "sd": 806.3637981080623,
+   "min": -1633.91,
+   "median": -82.57499999999982,
+   "max": 3026.7774999999992
+  },
+  "happiness": {
+   "mean": 6.046275862068966,
+   "sd": 0.9146367011596789,
+   "min": 2.707,
+   "median": 6.188,
+   "max": 7.741
+  },
+  "social_support": {
+   "mean": 1.2837471264367815,
+   "sd": 0.2198513355202072,
+   "min": 0.471,
+   "median": 1.346,
+   "max": 1.617
+  },
+  "ua_safety": {
+   "mean": 7.527902298850574,
+   "sd": 1.1981203109820304,
+   "min": 5.062250000000001,
+   "median": 7.5505,
+   "max": 10.0
+  },
+  "ua_healthcare": {
+   "mean": 6.302210727969348,
+   "sd": 1.5931577814847084,
+   "min": 2.862333333333333,
+   "median": 6.403666666666666,
+   "max": 8.9525
+  },
+  "ua_tolerance": {
+   "mean": 6.479341954022987,
+   "sd": 2.018155324649531,
+   "min": 1.406,
+   "median": 6.884,
+   "max": 9.71
+  },
+  "ua_environment": {
+   "mean": 5.000418103448276,
+   "sd": 2.2814874970214625,
+   "min": 1.0,
+   "median": 4.53325,
+   "max": 9.2565
+  }
+ },
+ "n_negative_savings": 44
+}

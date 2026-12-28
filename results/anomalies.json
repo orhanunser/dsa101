@@ -1,0 +1,117 @@
+{
+ "z_cut": 2.0,
+ "flagged": [
+  {
+   "country": "Lebanon",
+   "savings": -1150.79,
+   "happiness": 2.707,
+   "expected": 4.884,
+   "z": -4.177,
+   "flag_rate": 0.984
+  },
+  {
+   "country": "India",
+   "savings": 159.98,
+   "happiness": 4.054,
+   "expected": 6.075,
+   "z": -3.699,
+   "flag_rate": 1.0
+  },
+  {
+   "country": "Tanzania",
+   "savings": -340.865,
+   "happiness": 3.781,
+   "expected": 5.62,
+   "z": -3.392,
+   "flag_rate": 1.0
+  },
+  {
+   "country": "Egypt",
+   "savings": -201.185,
+   "happiness": 3.977,
+   "expected": 5.747,
+   "z": -3.263,
+   "flag_rate": 1.0
+  },
+  {
+   "country": "Tunisia",
+   "savings": -166.17,
+   "happiness": 4.422,
+   "expected": 5.778,
+   "z": -2.548,
+   "flag_rate": 0.981
+  },
+  {
+   "country": "Kenya",
+   "savings": -290.515,
+   "happiness": 4.47,
+   "expected": 5.665,
+   "z": -2.274,
+   "flag_rate": 0.799
+  },
+  {
+   "country": "Cambodia",
+   "savings": -616.8,
+   "happiness": 4.341,
+   "expected": 5.369,
+   "z": -2.004,
+   "flag_rate": 0.531
+  }
+ ],
+ "flagged_above_break": 0,
+ "closest_rich": {
+  "country": "South Korea",
+  "z": -1.98
+ },
+ "isolation_forest_overlap": [
+  "India",
+  "Lebanon",
+  "Tanzania"
+ ],
+ "unusual_cities": [
+  "Lagos",
+  "Zurich",
+  "Bern",
+  "Caracas",
+  "Beirut",
+  "Cairo",
+  "Baltimore",
+  "Lausanne",
+  "Geneva",
+  "San Jose"
+ ],
+ "cutoffs": {
+  "1.5": {
+   "flagged": 14,
+   "rich": [
+    "South Korea"
+   ]
+  },
+  "2.0": {
+   "flagged": 7,
+   "rich": []
+  },
+  "2.5": {
+   "flagged": 5,
+   "rich": []
+  },
+  "3.0": {
+   "flagged": 4,
+   "rich": []
+  }
+ },
+ "east_asia": {
+  "n": 6,
+  "below_line": 5,
+  "above_line": 0,
+  "mean_z": -1.0,
+  "median_z": -1.14
+ },
+ "latin_america": {
+  "n": 16,
+  "below_line": 3,
+  "above_line": 13,
+  "mean_z": 0.66,
+  "median_z": 0.67
+ }
+}

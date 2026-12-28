@@ -1,0 +1,262 @@
+{
+ "plateau": {
+  "without the 7 anomalous countries": {
+   "n": 80,
+   "break": 1200.0,
+   "break_ci": [
+    0.0,
+    1600.0
+   ],
+   "slope_before": 0.718,
+   "slope_before_ci": [
+    0.26,
+    0.88
+   ],
+   "slope_after": 0.004,
+   "slope_after_ci": [
+    -0.719,
+    0.688
+   ],
+   "slope_change": -0.713,
+   "slope_change_ci": [
+    -1.459,
+    0.43
+   ],
+   "share_boot_flatter": 0.963,
+   "break_test": {
+    "supF": 6.51,
+    "p": 0.028
+   },
+   "rho": 0.65
+  },
+  "without Lebanon": {
+   "n": 86,
+   "break": 1350.0,
+   "break_ci": [
+    0.0,
+    1600.0
+   ],
+   "slope_before": 0.798,
+   "slope_before_ci": [
+    0.112,
+    1.041
+   ],
+   "slope_after": -0.068,
+   "slope_after_ci": [
+    -0.703,
+    1.005
+   ],
+   "slope_change": -0.867,
+   "slope_change_ci": [
+    -1.557,
+    0.774
+   ],
+   "share_boot_flatter": 0.905,
+   "break_test": {
+    "supF": 4.62,
+    "p": 0.028
+   },
+   "rho": 0.63
+  },
+  "countries with 2+ cities": {
+   "n": 33,
+   "break": 1250.0,
+   "break_ci": [
+    150.0,
+    1550.0
+   ],
+   "slope_before": 0.908,
+   "slope_before_ci": [
+    -0.845,
+    1.772
+   ],
+   "slope_after": -0.101,
+   "slope_after_ci": [
+    -0.738,
+    1.301
+   ],
+   "slope_change": -1.009,
+   "slope_change_ci": [
+    -1.992,
+    2.19
+   ],
+   "share_boot_flatter": 0.924,
+   "break_test": {
+    "supF": 5.41,
+    "p": 0.058
+   },
+   "rho": 0.75
+  },
+  "high-quality price rows only": {
+   "n": 87,
+   "break": 1200.0,
+   "break_ci": [
+    0.0,
+    1550.0
+   ],
+   "slope_before": 0.909,
+   "slope_before_ci": [
+    0.339,
+    1.706
+   ],
+   "slope_after": -0.051,
+   "slope_after_ci": [
+    -0.677,
+    0.869
+   ],
+   "slope_change": -0.959,
+   "slope_change_ci": [
+    -1.725,
+    0.59
+   ],
+   "share_boot_flatter": 0.961,
+   "break_test": {
+    "supF": 6.02,
+    "p": 0.068
+   },
+   "rho": 0.64
+  },
+  "savings = salary - rent": {
+   "n": 87,
+   "break": 1850.0,
+   "break_ci": [
+    0.0,
+    2200.0
+   ],
+   "slope_before": 0.811,
+   "slope_before_ci": [
+    0.611,
+    3.318
+   ],
+   "slope_after": -0.057,
+   "slope_after_ci": [
+    -0.849,
+    0.581
+   ],
+   "slope_change": -0.869,
+   "slope_change_ci": [
+    -2.837,
+    -0.56
+   ],
+   "share_boot_flatter": 0.989,
+   "break_test": {
+    "supF": 7.27,
+    "p": 0.0155
+   },
+   "rho": 0.73
+  },
+  "half of the non-rent basket": {
+   "n": 87,
+   "break": 1450.0,
+   "break_ci": [
+    0.0,
+    1850.0
+   ],
+   "slope_before": 0.883,
+   "slope_before_ci": [
+    0.586,
+    2.33
+   ],
+   "slope_after": -0.027,
+   "slope_after_ci": [
+    -0.796,
+    0.634
+   ],
+   "slope_change": -0.91,
+   "slope_change_ci": [
+    -2.099,
+    -0.44
+   ],
+   "share_boot_flatter": 0.978,
+   "break_test": {
+    "supF": 6.97,
+    "p": 0.0305
+   },
+   "rho": 0.69
+  },
+  "rent outside the centre": {
+   "n": 87,
+   "break": 1350.0,
+   "break_ci": [
+    0.0,
+    1800.0
+   ],
+   "slope_before": 0.951,
+   "slope_before_ci": [
+    0.645,
+    2.781
+   ],
+   "slope_after": -0.076,
+   "slope_after_ci": [
+    -0.771,
+    0.614
+   ],
+   "slope_change": -1.026,
+   "slope_change_ci": [
+    -2.882,
+    -0.586
+   ],
+   "share_boot_flatter": 0.985,
+   "break_test": {
+    "supF": 8.83,
+    "p": 0.058
+   },
+   "rho": 0.65
+  }
+ },
+ "salary": {
+  "rho_savings": 0.641,
+  "rho_salary": 0.77,
+  "rho_savings_ci": [
+   0.477,
+   0.752
+  ],
+  "rho_salary_ci": [
+   0.649,
+   0.847
+  ],
+  "rho_diff": -0.129,
+  "rho_diff_ci": [
+   -0.239,
+   -0.037
+  ],
+  "cv_r2": {
+   "savings": {
+    "R2": 0.299,
+    "split_range": [
+     0.165,
+     0.404
+    ]
+   },
+   "salary": {
+    "R2": 0.448,
+    "split_range": [
+     0.345,
+     0.504
+    ]
+   },
+   "log_salary": {
+    "R2": 0.494,
+    "split_range": [
+     0.465,
+     0.512
+    ]
+   },
+   "log_salary_plus_savings": {
+    "R2": 0.471,
+    "split_range": [
+     0.443,
+     0.495
+    ]
+   }
+  },
+  "cv_diff_savings_minus_salary": {
+   "diff": -0.149,
+   "split_range": [
+    -0.288,
+    0.046
+   ]
+  },
+  "rho_between": 0.84
+ }
+}

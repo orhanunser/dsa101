@@ -1,0 +1,83 @@
+{
+ "n_columns": 29,
+ "explained": [
+  0.5777,
+  0.1035,
+  0.057,
+  0.0358,
+  0.029
+ ],
+ "cumulative_2": 0.6812,
+ "pc1_positive_loadings": 28,
+ "pc2_top": {
+  "gasoline_1l": 0.476,
+  "mortgage_rate": -0.37,
+  "apples_1kg": -0.292,
+  "water_1_5l": -0.285,
+  "buy_m2_center": 0.275,
+  "internet": -0.244
+ },
+ "pc2_by_continent": {
+  "Africa": -1.29,
+  "Asia": -0.05,
+  "Europe": 1.68,
+  "North America": -1.85,
+  "Oceania": 0.35,
+  "South America": -1.21
+ },
+ "k_table": [
+  {
+   "k": 2,
+   "silhouette": 0.374,
+   "ari_ward": 0.75,
+   "stability": 0.79
+  },
+  {
+   "k": 3,
+   "silhouette": 0.457,
+   "ari_ward": 0.95,
+   "stability": 0.97
+  },
+  {
+   "k": 4,
+   "silhouette": 0.361,
+   "ari_ward": 0.58,
+   "stability": 0.67
+  },
+  {
+   "k": 5,
+   "silhouette": 0.364,
+   "ari_ward": 0.63,
+   "stability": 0.69
+  },
+  {
+   "k": 6,
+   "silhouette": 0.327,
+   "ari_ward": 0.53,
+   "stability": 0.81
+  }
+ ],
+ "groups": {
+  "balanced": {
+   "n": 121,
+   "savings": 891.252,
+   "qol": 6.795,
+   "happiness": 6.706,
+   "us_share": 0.0
+  },
+  "high savings": {
+   "n": 65,
+   "savings": 1998.241,
+   "qol": 5.918,
+   "happiness": 6.73,
+   "us_share": 0.923
+  },
+  "low savings": {
+   "n": 56,
+   "savings": -236.676,
+   "qol": 5.104,
+   "happiness": 5.415,
+   "us_share": 0.0
+  }
+ }
+}

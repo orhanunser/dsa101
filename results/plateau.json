@@ -1,0 +1,135 @@
+{
+ "main": {
+  "n": 87,
+  "break": 1200.0,
+  "break_ci": [
+   0.0,
+   1550.0
+  ],
+  "slope_before": 0.908,
+  "slope_before_ci": [
+   0.39,
+   1.716
+  ],
+  "slope_after": -0.049,
+  "slope_after_ci": [
+   -0.716,
+   0.845
+  ],
+  "slope_change": -0.957,
+  "slope_change_ci": [
+   -1.72,
+   0.556
+  ],
+  "share_boot_flatter": 0.965,
+  "break_test": {
+   "supF": 5.94,
+   "p": 0.069
+  }
+ },
+ "linear_slope": 0.707,
+ "spearman": {
+  "rho": 0.641,
+  "ci": [
+   0.477,
+   0.752
+  ],
+  "p": 2.3630196016481154e-11
+ },
+ "curves": [
+  {
+   "shape": "savings, straight line",
+   "R2": 0.388,
+   "BIC": -50.3
+  },
+  {
+   "shape": "savings, broken line",
+   "R2": 0.429,
+   "BIC": -47.4
+  },
+  {
+   "shape": "savings, quadratic",
+   "R2": 0.416,
+   "BIC": -50.0
+  },
+  {
+   "shape": "log net salary, straight line",
+   "R2": 0.522,
+   "BIC": -71.8
+  }
+ ],
+ "high_group": {
+  "cut": 1000,
+  "n": 18,
+  "n_above_break": 12,
+  "countries": [
+   "Iceland",
+   "France",
+   "Netherlands",
+   "Sweden",
+   "Belgium",
+   "Singapore",
+   "Finland",
+   "Norway",
+   "South Korea",
+   "Canada",
+   "Germany",
+   "Denmark",
+   "New Zealand",
+   "Luxembourg",
+   "United Arab Emirates",
+   "United States",
+   "Australia",
+   "Switzerland"
+  ],
+  "savings": {
+   "rho": -0.131,
+   "ci": [
+    -0.59,
+    0.382
+   ],
+   "p": 0.6041941281040611
+  },
+  "social_support": {
+   "rho": 0.802,
+   "ci": [
+    0.489,
+    0.946
+   ],
+   "p": 6.280599966390896e-05
+  },
+  "freedom": {
+   "rho": 0.796,
+   "ci": [
+    0.451,
+    0.956
+   ],
+   "p": 7.866871839732889e-05
+  }
+ },
+ "city": {
+  "n": 242,
+  "break": 1100.0,
+  "break_ci": [
+   298.0,
+   1450.0
+  ],
+  "slope_before": 0.878,
+  "slope_before_ci": [
+   0.645,
+   1.333
+  ],
+  "slope_after": -0.075,
+  "slope_after_ci": [
+   -0.22,
+   0.353
+  ],
+  "slope_change": -0.953,
+  "slope_change_ci": [
+   -1.372,
+   -0.554
+  ],
+  "share_boot_flatter": 0.983,
+  "rho": 0.685
+ }
+}

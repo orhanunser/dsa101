@@ -1,0 +1,693 @@
+{
+ "raw": {
+  "gdp": {
+   "label": "GDP per capita",
+   "group": "money",
+   "rho": 0.783671349296562,
+   "ci_low": 0.666,
+   "ci_high": 0.864,
+   "p": 2.897100668215477e-19,
+   "p_holm": 7.242751670538693e-18
+  },
+  "ua_environment": {
+   "label": "Environmental quality",
+   "group": "quality of life",
+   "rho": 0.7697235625743427,
+   "ci_low": 0.656,
+   "ci_high": 0.851,
+   "p": 3.004923055445692e-18,
+   "p_holm": 7.21181533306966e-17
+  },
+  "net_salary": {
+   "label": "Net salary",
+   "group": "money",
+   "rho": 0.7696142087189347,
+   "ci_low": 0.649,
+   "ci_high": 0.847,
+   "p": 3.058547567324881e-18,
+   "p_holm": 7.21181533306966e-17
+  },
+  "ua_healthcare": {
+   "label": "Healthcare",
+   "group": "quality of life",
+   "rho": 0.7374277239438468,
+   "ci_low": 0.623,
+   "ci_high": 0.822,
+   "p": 3.786638093095923e-16,
+   "p_holm": 8.330603804811032e-15
+  },
+  "social_support": {
+   "label": "Social support",
+   "group": "WHR items",
+   "rho": 0.73323521542062,
+   "ci_low": 0.593,
+   "ci_high": 0.836,
+   "p": 6.73629006478888e-16,
+   "p_holm": 1.414620913605665e-14
+  },
+  "pc1": {
+   "label": "Price level (PC1)",
+   "group": "prices",
+   "rho": 0.7226193893573468,
+   "ci_low": 0.574,
+   "ci_high": 0.832,
+   "p": 2.762918868022556e-15,
+   "p_holm": 5.525837736045111e-14
+  },
+  "ua_business_freedom": {
+   "label": "Business freedom",
+   "group": "quality of life",
+   "rho": 0.6942178885496879,
+   "ci_low": 0.544,
+   "ci_high": 0.799,
+   "p": 8.921768295306614e-14,
+   "p_holm": 1.6951359761082567e-12
+  },
+  "total_cost": {
+   "label": "Cost of living",
+   "group": "prices",
+   "rho": 0.655558137528391,
+   "ci_low": 0.482,
+   "ci_high": 0.785,
+   "p": 5.565620702122199e-12,
+   "p_holm": 1.0018117263819958e-10
+  },
+  "savings": {
+   "label": "Monthly savings",
+   "group": "money",
+   "rho": 0.640567546516211,
+   "ci_low": 0.477,
+   "ci_high": 0.752,
+   "p": 2.3630196016481154e-11,
+   "p_holm": 4.017133322801796e-10
+  },
+  "ua_education": {
+   "label": "Education",
+   "group": "quality of life",
+   "rho": 0.634601386624025,
+   "ci_low": 0.486,
+   "ci_high": 0.748,
+   "p": 4.1108422104749365e-11,
+   "p_holm": 6.577347536759898e-10
+  },
+  "healthy_life": {
+   "label": "Healthy life expectancy",
+   "group": "WHR items",
+   "rho": 0.6267924934786357,
+   "ci_low": 0.474,
+   "ci_high": 0.749,
+   "p": 8.335489094935508e-11,
+   "p_holm": 1.2503233642403263e-09
+  },
+  "low_corruption": {
+   "label": "Low corruption",
+   "group": "WHR items",
+   "rho": 0.5980989879214146,
+   "ci_low": 0.403,
+   "ci_high": 0.739,
+   "p": 9.524604504195807e-10,
+   "p_holm": 1.2381985855454549e-08
+  },
+  "ua_internet": {
+   "label": "Internet access",
+   "group": "quality of life",
+   "rho": 0.543616240875735,
+   "ci_low": 0.366,
+   "ci_high": 0.686,
+   "p": 5.2956811378998346e-08,
+   "p_holm": 5.825249251689818e-07
+  },
+  "ua_tolerance": {
+   "label": "Tolerance",
+   "group": "quality of life",
+   "rho": 0.5150019820439752,
+   "ci_low": 0.326,
+   "ci_high": 0.67,
+   "p": 3.3324429021144323e-07,
+   "p_holm": 3.332442902114432e-06
+  },
+  "freedom": {
+   "label": "Freedom to choose",
+   "group": "WHR items",
+   "rho": 0.4815528673247564,
+   "ci_low": 0.277,
+   "ci_high": 0.648,
+   "p": 2.3361711556473033e-06,
+   "p_holm": 2.1025540400825728e-05
+  },
+  "ua_commute": {
+   "label": "Commute",
+   "group": "quality of life",
+   "rho": 0.4397318889513374,
+   "ci_low": 0.247,
+   "ci_high": 0.606,
+   "p": 2.03116284228858e-05,
+   "p_holm": 0.0001624930273830864
+  },
+  "ua_economy": {
+   "label": "Economy",
+   "group": "quality of life",
+   "rho": 0.43344223155217526,
+   "ci_low": 0.252,
+   "ci_high": 0.588,
+   "p": 2.7455172502002934e-05,
+   "p_holm": 0.00019218620751402054
+  },
+  "ua_safety": {
+   "label": "Safety",
+   "group": "quality of life",
+   "rho": 0.31973244757042346,
+   "ci_low": 0.128,
+   "ci_high": 0.486,
+   "p": 0.0025378122655482743,
+   "p_holm": 0.015226873593289645
+  },
+  "generosity": {
+   "label": "Generosity",
+   "group": "WHR items",
+   "rho": 0.2913978206571078,
+   "ci_low": 0.07,
+   "ci_high": 0.499,
+   "p": 0.00617458037988303,
+   "p_holm": 0.03087290189941515
+  },
+  "ua_startups": {
+   "label": "Startups",
+   "group": "quality of life",
+   "rho": 0.06361718511564246,
+   "ci_low": -0.148,
+   "ci_high": 0.269,
+   "p": 0.5582837936303773,
+   "p_holm": 1.0
+  },
+  "ua_outdoors": {
+   "label": "Outdoors",
+   "group": "quality of life",
+   "rho": 0.040018227552842955,
+   "ci_low": -0.174,
+   "ci_high": 0.259,
+   "p": 0.7128629035552146,
+   "p_holm": 1.0
+  },
+  "ua_leisure_culture": {
+   "label": "Leisure and culture",
+   "group": "quality of life",
+   "rho": -0.022353750609651963,
+   "ci_low": -0.255,
+   "ci_high": 0.204,
+   "p": 0.8371722384183689,
+   "p_holm": 1.0
+  },
+  "ua_tax_friendliness": {
+   "label": "Tax friendliness",
+   "group": "quality of life",
+   "rho": -0.05876938779473801,
+   "ci_low": -0.25,
+   "ci_high": 0.143,
+   "p": 0.5887119238929324,
+   "p_holm": 1.0
+  },
+  "ua_housing_affordability": {
+   "label": "Housing affordability",
+   "group": "prices",
+   "rho": -0.5472845823384935,
+   "ci_low": -0.694,
+   "ci_high": -0.381,
+   "p": 4.1309977395682746e-08,
+   "p_holm": 4.95719728748193e-07
+  },
+  "rent_to_salary": {
+   "label": "Rent / salary",
+   "group": "prices",
+   "rho": -0.604243840878187,
+   "ci_low": -0.724,
+   "ci_high": -0.433,
+   "p": 5.769196660866469e-10,
+   "p_holm": 8.076875325213056e-09
+  }
+ },
+ "not_linked": [
+  "Startups",
+  "Outdoors",
+  "Leisure and culture",
+  "Tax friendliness"
+ ],
+ "partial": {
+  "social_support": {
+   "label": "Social support",
+   "group": "WHR items",
+   "rho": 0.6323293898691578,
+   "ci_low": 0.447,
+   "ci_high": 0.774,
+   "p": 6.568780047313709e-11,
+   "p_holm": 1.57650721135529e-09,
+   "linked": true,
+   "rho_salary": 0.5325597964501275,
+   "ci_low_salary": 0.327,
+   "ci_high_salary": 0.707,
+   "p_holm_salary": 3.1363705255168856e-06,
+   "linked_salary": true
+  },
+  "gdp": {
+   "label": "GDP per capita",
+   "group": "money",
+   "rho": 0.5949024068096532,
+   "ci_low": 0.377,
+   "ci_high": 0.748,
+   "p": 1.540337596848455e-09,
+   "p_holm": 3.542776472751446e-08,
+   "linked": true,
+   "rho_salary": 0.3185422007180832,
+   "ci_low_salary": 0.083,
+   "ci_high_salary": 0.54,
+   "p_holm_salary": 0.05316397680338346,
+   "linked_salary": false
+  },
+  "ua_environment": {
+   "label": "Environmental quality",
+   "group": "quality of life",
+   "rho": 0.5863124609219211,
+   "ci_low": 0.428,
+   "ci_high": 0.715,
+   "p": 3.004559809134229e-09,
+   "p_holm": 6.610031580095304e-08,
+   "linked": true,
+   "rho_salary": 0.43377667424259536,
+   "ci_low_salary": 0.218,
+   "ci_high_salary": 0.604,
+   "p_holm_salary": 0.0006030795204971066,
+   "linked_salary": true
+  },
+  "ua_healthcare": {
+   "label": "Healthcare",
+   "group": "quality of life",
+   "rho": 0.5742070842028445,
+   "ci_low": 0.394,
+   "ci_high": 0.712,
+   "p": 7.45828313024684e-09,
+   "p_holm": 1.5662394573518365e-07,
+   "linked": true,
+   "rho_salary": 0.43640061456916895,
+   "ci_low_salary": 0.179,
+   "ci_high_salary": 0.627,
+   "p_holm_salary": 0.0005595443447586025,
+   "linked_salary": true
+  },
+  "net_salary": {
+   "label": "Net salary",
+   "group": "money",
+   "rho": 0.5555741582078219,
+   "ci_low": 0.341,
+   "ci_high": 0.697,
+   "p": 2.8188856344462888e-08,
+   "p_holm": 5.637771268892578e-07,
+   "linked": true,
+   "rho_salary": NaN,
+   "ci_low_salary": NaN,
+   "ci_high_salary": NaN,
+   "p_holm_salary": NaN,
+   "linked_salary": NaN
+  },
+  "pc1": {
+   "label": "Price level (PC1)",
+   "group": "prices",
+   "rho": 0.5456886271580327,
+   "ci_low": 0.326,
+   "ci_high": 0.724,
+   "p": 5.525064791792421e-08,
+   "p_holm": 1.04976231044056e-06,
+   "linked": true,
+   "rho_salary": 0.16393475227220777,
+   "ci_low_salary": -0.075,
+   "ci_high_salary": 0.442,
+   "p_holm_salary": 1.0,
+   "linked_salary": false
+  },
+  "total_cost": {
+   "label": "Cost of living",
+   "group": "prices",
+   "rho": 0.5053665849960938,
+   "ci_low": 0.288,
+   "ci_high": 0.672,
+   "p": 6.952062313826253e-07,
+   "p_holm": 1.2513712164887255e-05,
+   "linked": true,
+   "rho_salary": 0.047350863177071496,
+   "ci_low_salary": -0.178,
+   "ci_high_salary": 0.312,
+   "p_holm_salary": 1.0,
+   "linked_salary": false
+  },
+  "ua_tolerance": {
+   "label": "Tolerance",
+   "group": "quality of life",
+   "rho": 0.4766830798253264,
+   "ci_low": 0.287,
+   "ci_high": 0.636,
+   "p": 3.488972038604816e-06,
+   "p_holm": 5.931252465628187e-05,
+   "linked": true,
+   "rho_salary": 0.45652580725986397,
+   "ci_low_salary": 0.271,
+   "ci_high_salary": 0.616,
+   "p_holm_salary": 0.00021922475401464468,
+   "linked_salary": true
+  },
+  "freedom": {
+   "label": "Freedom to choose",
+   "group": "WHR items",
+   "rho": 0.47428342860915085,
+   "ci_low": 0.275,
+   "ci_high": 0.641,
+   "p": 3.967185303568293e-06,
+   "p_holm": 6.347496485709268e-05,
+   "linked": true,
+   "rho_salary": 0.4926836408923837,
+   "ci_low_salary": 0.287,
+   "ci_high_salary": 0.653,
+   "p_holm_salary": 3.3225364266159724e-05,
+   "linked_salary": true
+  },
+  "ua_business_freedom": {
+   "label": "Business freedom",
+   "group": "quality of life",
+   "rho": 0.45055568111311345,
+   "ci_low": 0.243,
+   "ci_high": 0.622,
+   "p": 1.3427879382479687e-05,
+   "p_holm": 0.0002014181907371953,
+   "linked": true,
+   "rho_salary": 0.2188113629758409,
+   "ci_low_salary": -0.006,
+   "ci_high_salary": 0.429,
+   "p_holm_salary": 0.687392564257194,
+   "linked_salary": false
+  },
+  "healthy_life": {
+   "label": "Healthy life expectancy",
+   "group": "WHR items",
+   "rho": 0.42476912076584195,
+   "ci_low": 0.191,
+   "ci_high": 0.617,
+   "p": 4.575665736713353e-05,
+   "p_holm": 0.0006405932031398695,
+   "linked": true,
+   "rho_salary": 0.18755545868789109,
+   "ci_low_salary": -0.076,
+   "ci_high_salary": 0.442,
+   "p_holm_salary": 1.0,
+   "linked_salary": false
+  },
+  "low_corruption": {
+   "label": "Low corruption",
+   "group": "WHR items",
+   "rho": 0.3939320155108554,
+   "ci_low": 0.164,
+   "ci_high": 0.577,
+   "p": 0.00017497120434381263,
+   "p_holm": 0.002274625656469564,
+   "linked": true,
+   "rho_salary": 0.30359422898816807,
+   "ci_low_salary": 0.072,
+   "ci_high_salary": 0.503,
+   "p_holm_salary": 0.08079404062185276,
+   "linked_salary": false
+  },
+  "ua_education": {
+   "label": "Education",
+   "group": "quality of life",
+   "rho": 0.3247943339294988,
+   "ci_low": 0.09,
+   "ci_high": 0.525,
+   "p": 0.002279905384025423,
+   "p_holm": 0.025078959224279655,
+   "linked": true,
+   "rho_salary": 0.02109255632017506,
+   "ci_low_salary": -0.197,
+   "ci_high_salary": 0.262,
+   "p_holm_salary": 1.0,
+   "linked_salary": false
+  },
+  "ua_internet": {
+   "label": "Internet access",
+   "group": "quality of life",
+   "rho": 0.2497616722470848,
+   "ci_low": 0.032,
+   "ci_high": 0.46,
+   "p": 0.0203849032766859,
+   "p_holm": 0.203849032766859,
+   "linked": false,
+   "rho_salary": -0.015308836767710415,
+   "ci_low_salary": -0.234,
+   "ci_high_salary": 0.217,
+   "p_holm_salary": 1.0,
+   "linked_salary": false
+  },
+  "ua_economy": {
+   "label": "Economy",
+   "group": "quality of life",
+   "rho": 0.22627472603953763,
+   "ci_low": -0.003,
+   "ci_high": 0.437,
+   "p": 0.036176905074118686,
+   "p_holm": 0.3255921456670682,
+   "linked": false,
+   "rho_salary": 0.09328587122679892,
+   "ci_low_salary": -0.158,
+   "ci_high_salary": 0.351,
+   "p_holm_salary": 1.0,
+   "linked_salary": false
+  },
+  "ua_commute": {
+   "label": "Commute",
+   "group": "quality of life",
+   "rho": 0.20508668982997297,
+   "ci_low": -0.023,
+   "ci_high": 0.428,
+   "p": 0.05819140342320462,
+   "p_holm": 0.46553122738563696,
+   "linked": false,
+   "rho_salary": 0.1346371871893889,
+   "ci_low_salary": -0.075,
+   "ci_high_salary": 0.362,
+   "p_holm_salary": 1.0,
+   "linked_salary": false
+  },
+  "generosity": {
+   "label": "Generosity",
+   "group": "WHR items",
+   "rho": 0.13319241459155426,
+   "ci_low": -0.098,
+   "ci_high": 0.36,
+   "p": 0.22149710940924444,
+   "p_holm": 1.0,
+   "linked": false,
+   "rho_salary": 0.14123360743695834,
+   "ci_low_salary": -0.045,
+   "ci_high_salary": 0.333,
+   "p_holm_salary": 1.0,
+   "linked_salary": false
+  },
+  "ua_safety": {
+   "label": "Safety",
+   "group": "quality of life",
+   "rho": 0.07437473675508853,
+   "ci_low": -0.142,
+   "ci_high": 0.281,
+   "p": 0.4961412873244233,
+   "p_holm": 1.0,
+   "linked": false,
+   "rho_salary": -0.010142867507564313,
+   "ci_low_salary": -0.248,
+   "ci_high_salary": 0.232,
+   "p_holm_salary": 1.0,
+   "linked_salary": false
+  },
+  "ua_outdoors": {
+   "label": "Outdoors",
+   "group": "quality of life",
+   "rho": -0.015263067028482026,
+   "ci_low": -0.227,
+   "ci_high": 0.192,
+   "p": 0.8890702692814051,
+   "p_holm": 1.0,
+   "linked": false,
+   "rho_salary": -0.1787429384888471,
+   "ci_low_salary": -0.362,
+   "ci_high_salary": 0.032,
+   "p_holm_salary": 1.0,
+   "linked_salary": false
+  },
+  "ua_tax_friendliness": {
+   "label": "Tax friendliness",
+   "group": "quality of life",
+   "rho": -0.030983186447172968,
+   "ci_low": -0.225,
+   "ci_high": 0.162,
+   "p": 0.7770313588666493,
+   "p_holm": 1.0,
+   "linked": false,
+   "rho_salary": -0.17664362394192948,
+   "ci_low_salary": -0.374,
+   "ci_high_salary": 0.047,
+   "p_holm_salary": 1.0,
+   "linked_salary": false
+  },
+  "ua_leisure_culture": {
+   "label": "Leisure and culture",
+   "group": "quality of life",
+   "rho": -0.03563350565532473,
+   "ci_low": -0.253,
+   "ci_high": 0.181,
+   "p": 0.7446365930220876,
+   "p_holm": 1.0,
+   "linked": false,
+   "rho_salary": -0.08955894897955531,
+   "ci_low_salary": -0.308,
+   "ci_high_salary": 0.142,
+   "p_holm_salary": 1.0,
+   "linked_salary": false
+  },
+  "rent_to_salary": {
+   "label": "Rent / salary",
+   "group": "prices",
+   "rho": -0.03748922711828854,
+   "ci_low": -0.355,
+   "ci_high": 0.258,
+   "p": 0.7318287051831525,
+   "p_holm": 1.0,
+   "linked": false,
+   "rho_salary": 0.015127598995310843,
+   "ci_low_salary": -0.259,
+   "ci_high_salary": 0.291,
+   "p_holm_salary": 1.0,
+   "linked_salary": false
+  },
+  "ua_startups": {
+   "label": "Startups",
+   "group": "quality of life",
+   "rho": -0.1068538964961054,
+   "ci_low": -0.323,
+   "ci_high": 0.116,
+   "p": 0.3274667569916202,
+   "p_holm": 1.0,
+   "linked": false,
+   "rho_salary": -0.24416161671869993,
+   "ci_low_salary": -0.429,
+   "ci_high_salary": -0.019,
+   "p_holm_salary": 0.3991589193339,
+   "linked_salary": false
+  },
+  "ua_housing_affordability": {
+   "label": "Housing affordability",
+   "group": "prices",
+   "rho": -0.38968052999207825,
+   "ci_low": -0.581,
+   "ci_high": -0.161,
+   "p": 0.00020840652807209968,
+   "p_holm": 0.002500878336865196,
+   "linked": true,
+   "rho_salary": -0.16168728697118054,
+   "ci_low_salary": -0.394,
+   "ci_high_salary": 0.091,
+   "p_holm_salary": 1.0,
+   "linked_salary": false
+  }
+ },
+ "linked_after_money": [
+  "social_support",
+  "ua_environment",
+  "ua_healthcare",
+  "ua_tolerance",
+  "freedom"
+ ],
+ "split": {
+  "n_low": 69,
+  "n_high": 18,
+  "savings": {
+   "low": 0.371,
+   "low_ci": [
+    0.127,
+    0.571
+   ],
+   "high": -0.131,
+   "high_ci": [
+    -0.59,
+    0.365
+   ],
+   "diff": -0.502,
+   "diff_ci": [
+    -1.013,
+    0.056
+   ]
+  },
+  "social_support": {
+   "low": 0.698,
+   "low_ci": [
+    0.536,
+    0.817
+   ],
+   "high": 0.802,
+   "high_ci": [
+    0.512,
+    0.95
+   ],
+   "diff": 0.104,
+   "diff_ci": [
+    -0.198,
+    0.325
+   ]
+  },
+  "freedom": {
+   "low": 0.353,
+   "low_ci": [
+    0.117,
+    0.548
+   ],
+   "high": 0.796,
+   "high_ci": [
+    0.44,
+    0.963
+   ],
+   "diff": 0.443,
+   "diff_ci": [
+    0.062,
+    0.727
+   ]
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Pearson correlation",
+   "n": 87,
+   "rank_agreement": 0.95,
+   "sign_flips": 0,
+   "savings": 0.62,
+   "social_support": 0.82
+  },
+  {
+   "variant": "without 7 anomalous countries",
+   "n": 80,
+   "rank_agreement": 0.98,
+   "sign_flips": 0,
+   "savings": 0.65,
+   "social_support": 0.66
+  },
+  {
+   "variant": "countries with 2+ cities",
+   "n": 33,
+   "rank_agreement": 0.89,
+   "sign_flips": 0,
+   "savings": 0.75,
+   "social_support": 0.74
+  },
+  {
+   "variant": "mean of cities",
+   "n": 87,
+   "rank_agreement": 1.0,
+   "sign_flips": 0,
+   "savings": 0.64,
+   "social_support": 0.73
+  }
+ ]
+}
