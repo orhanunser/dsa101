@@ -37,6 +37,7 @@ Both options write to `results/` and `figures/`. All random steps use seed 0. We
 | `src/step8_figures.py` | The figures |
 | `src/step9_tables.py` | The tables |
 | `results/` | All output numbers (JSON, CSV, and `tables.md`) |
+| `AI_USAGE_LOG.pdf` | How we used AI tools, what we decided, and what was corrected |
 
 ## Where each part of the paper comes from
 
